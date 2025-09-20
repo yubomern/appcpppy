@@ -1,0 +1,3 @@
+username=ayoubsmayen
+password=123456Az
+age= 28
